@@ -1,1 +1,5 @@
-Welcome to the qctf-starter-2015 wiki!
+### QCTF Starter 2015 прошёл 28 ноября 2015 года
+
+Описание [заданий](Tasks)
+
+Описание [проверяющей системы](Checksystem)
